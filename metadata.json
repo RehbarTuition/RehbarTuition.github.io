@@ -1,0 +1,8 @@
+{
+  "name": "Rehbar Tuition Centre",
+  "description": "Rehbar Tuition Centre — Learn, Practice, Excel. Classes 1st to 9th starting 15th December for Maths, English, Urdu, Science, and Geography. Near Musharaf Majeed Batt Shop.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
